@@ -1,0 +1,5 @@
+{
+  "devDependencies": {
+    "@angular-architects/native-federation": "^22.3.1"
+  }
+}

@@ -8,6 +8,7 @@ export default withNativeFederation({
 
   exposes: {
     './Component': './projects/merchant-insights/src/app/app.ts',
+    './routes': './projects/merchant-insights/src/app/insights/insights.routes.ts',
   },
 
   //shareScope: autoShareScope({level: 'minor'}),
