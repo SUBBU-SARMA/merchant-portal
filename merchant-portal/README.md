@@ -2,6 +2,10 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.2.
 
+## How to run and test
+
+Node version, npm ci, npm start with the URL, npm test. For the shell: start the remote first, then npm run start:shell
+
 ## Development server
 
 To start a local development server, run:
